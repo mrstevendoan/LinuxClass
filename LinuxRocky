@@ -21,4 +21,5 @@ if [ "$STATUS" =~ L ]]; then
         fi
 else
         echo "Account for  $TARGET_USR is already UNLOCKED or does not exist."
+fi
 
